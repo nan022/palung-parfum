@@ -1,295 +1,142 @@
 <!DOCTYPE html>
 <html lang="id"><head><meta charset="utf-8">
-<title>Parfum 12 keyword</title>
-<meta name="claude:search" content="Landing page parfum pria rekaan bernama Palung, bisa dipakai unisex. Botol kaca terapung di laut 3D yang berubah dari mainan plastik menjadi badai sinematik lewat sapuan cahaya, satu keyword demi satu keyword, lalu prompt-nya bisa disalin. Warnanya toska gelap dan jingga menyala. Mirip video before-after prompt, WebGL ocean, scrollytelling.">
+<title>Palung eau de parfum</title>
+<meta name="claude:search" content="Landing page parfum pria rekaan bernama Palung yang juga nyaman untuk unisex. Berisi foto produk realistis di tepi laut, tiga tahap aroma, cara pakai, detail botol, pilihan ukuran, dan keranjang belanja yang berfungsi. Warnanya abu basalt, abu laut, dan jingga kekuningan. Mirip halaman produk e-commerce fragrance.">
+<meta name="description" content="Palung, eau de parfum beraroma garam laut, lada hitam, dan akar wangi. Dibuat untuk pria, nyaman dipakai siapa saja.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;800&family=Sofia+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&family=Figtree:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:dark;--sea:#06191c;--teal:#0e4345;--foam:#e8f2ee;--amb:#ffa347;--body:"Sofia Sans",system-ui,sans-serif;--disp:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--sea);color:var(--foam);font:17px/1.5 var(--body);overflow-x:clip}
-h1,h2,h3,p{margin:0}button{font:inherit;color:inherit;cursor:pointer}
-:focus-visible{outline:3px solid var(--amb);outline-offset:3px}
+:root{color-scheme:light;--ink:#17191b;--stone:#d3d1cc;--pale:#eceae6;--basalt:#1b1d1f;--mist:#c9cfd1;--amber:#8a5a14;--gut:max(5vw,18px);--disp:Jost,Futura,"Century Gothic",sans-serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--pale);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,figure,dl,dd{margin:0}img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+h1,h2{font-family:var(--disp);font-weight:400;letter-spacing:-.02em;text-wrap:balance}h2{font-size:clamp(33px,4.1vw,52px);line-height:1.08}
+.mark{font-family:var(--disp);font-weight:500;letter-spacing:.32em;text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 28px;border:1px solid transparent;border-radius:2px;text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.light{background:#fff;color:var(--ink)}.light:hover{background:var(--stone)}.dark{background:var(--ink);color:#fff}.dark:hover{background:#3a3e41}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head><body>
+
 <style>
-#demo{position:relative}
-.stick{position:sticky;top:0;height:100svh;overflow:hidden;background:#12343a}
-#cv{display:block;width:100%;height:100%}
-.stick::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#03101266,#03101200 22%,#03101200 52%,#031012cc)}
-#line{position:absolute;inset:0 auto 0 0;width:3px;margin-left:-1px;background:#fff;box-shadow:0 0 12px 4px #a9f6ff,0 0 60px 22px #4fd8f0aa;opacity:0}
-#cap{position:absolute;z-index:2;left:max(5vw,18px);right:18px;top:62px;text-shadow:0 2px 10px #0009,0 0 2px #0007;transition:opacity .4s}
-#cap b{display:block;font:700 clamp(31px,4.4vw,52px)/1.05 var(--body);letter-spacing:-.02em}#cap span{display:inline-block;margin-top:4px;font-size:clamp(17px,1.6vw,20px);font-weight:600;background:#071c21c4;border-radius:4px;padding:2px 10px}#cap span:empty{display:none}
-#demo.done #cap{opacity:0}
-.hud{position:absolute;z-index:2;left:max(5vw,18px);right:max(5vw,18px);bottom:16px}
-.pill{border:2px solid #7cc9d8;background:#071c21e0;border-radius:99px;padding:5px 15px;font-weight:700;font-size:19px;font-variant-numeric:tabular-nums}.pill small{font-size:13px;opacity:.75;font-weight:600}
-.row{display:flex;align-items:center;gap:8px}.row i{flex:1}
-.row button{border:0;background:#071c21d0;border-radius:99px;min-width:44px;height:44px;padding:0 15px;font-weight:600;font-size:15px}.row button:hover{background:#17474f}
-.row button:disabled{opacity:.4}
-.bars{display:flex;gap:4px;margin-top:6px}.bars button{flex:1;height:24px;border:0;background:none;padding:9px 0}
-.bars button::before{content:"";display:block;height:5px;border-radius:3px;background:#ffffff4d}.bars button.on::before{background:var(--amb)}
-.over{position:relative;margin-top:-100svh;pointer-events:none;z-index:1}.over a,.over button{pointer-events:auto}
-.top{position:absolute;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:12px max(5vw,18px);text-shadow:0 1px 6px #0008}
-.top b{font-size:20px}.top a{color:inherit;text-decoration:none;padding:12px 9px;font-weight:600;font-size:16px}.top a:hover{text-decoration:underline}
-.pane{min-height:100svh;padding:96px max(5vw,18px) 118px;display:flex;flex-direction:column;justify-content:flex-end;text-shadow:0 1px 12px #000b}
-.pane>div{max-width:410px;transition:opacity .5s}
-#demo:not(.done) .hero>div{opacity:0;visibility:hidden}
-.pane h1{font:700 23px/1.25 var(--body);margin-bottom:6px}.pane h2{font:800 clamp(50px,6.6vw,92px)/.86 var(--disp);margin-bottom:20px;text-transform:uppercase}
-.pane p{margin-bottom:16px}
-.buy{border:0;background:var(--amb);color:#1d0d00;border-radius:4px;min-height:50px;padding:0 26px;font-weight:700}.buy:hover{background:#ffbc78}
-dl{margin:0;display:grid;gap:12px}dt{font-size:15px;opacity:.85}dd{margin:0;font-size:22px;font-weight:700;line-height:1.2}
-@media(min-width:820px){.pane{justify-content:center}.hero{justify-content:flex-end;flex-direction:row;justify-content:space-between;align-items:flex-end}#aroma{align-items:flex-end}#aroma>div{width:380px}}
-@media(max-aspect-ratio:1/1){#cap{top:auto;bottom:128px}}
-@media(max-width:560px){.row .x{display:none}.pane{padding-bottom:112px}}
+header{position:fixed;inset:0 0 auto;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px var(--gut);color:#fff;transition:background .3s,color .3s}
+header.on{background:var(--pale);color:var(--ink)}
+header .mark{font-size:19px;text-decoration:none;padding:10px 0}
+nav{display:flex;align-items:center;gap:clamp(4px,2vw,26px)}nav a{text-decoration:none;padding:12px 6px}nav a:hover{text-decoration:underline;text-underline-offset:5px}
+nav button{border:0;background:none;min-height:44px;padding:0 6px;font-weight:600}
+.hero{position:relative;height:100svh;min-height:560px;max-height:1100px;overflow:hidden;background:#59636a;color:#fff}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:78% 60%;animation:near 14s cubic-bezier(.2,.6,.2,1) both;transform-origin:77% 60%}
+@keyframes near{from{transform:scale(1.06)}to{transform:none}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#12181ccc,#12181c80 38%,#12181c00 62%),linear-gradient(#12181c80,#12181c00 22%)}
+.say{position:absolute;z-index:1;left:var(--gut);bottom:clamp(40px,11vh,120px);max-width:min(44vw,560px)}
+.say h1{font-size:clamp(46px,6.6vw,96px);line-height:.98;font-weight:300}
+.say p{max-width:39ch;margin:22px 0 28px;font-size:18px}.act{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}.act a:not(.btn){padding:12px 0;text-underline-offset:5px}
+@media(max-aspect-ratio:9/10){
+.hero{max-height:none;min-height:600px}.hero img{object-position:50% 62%;transform-origin:50% 62%}
+.hero::after{background:linear-gradient(#141a1ec4,#141a1e73 30%,#141a1e00 42%,#101214 0,#10121400 66%,#101214cc)}
+.hero::after{background:linear-gradient(#141a1ecc,#141a1e80 26%,#141a1e00 40%,#141a1e00 68%,#101214cc 88%)}
+.say{inset:76px var(--gut) 26px;max-width:none;display:flex;flex-direction:column}.say h1{font-size:clamp(42px,12.4vw,76px)}.say p{margin:12px 0 0;font-size:17px;max-width:32ch}.act{margin-top:auto}.act .btn{flex:1}}
+@media(max-width:560px){nav a.opt{display:none}}
 </style>
-<main id="demo" class="done">
-<div class="stick"><canvas id="cv" aria-label="Botol parfum Palung terapung di laut badai, dikelilingi tentakel dan pecahan karang"></canvas><div id="line"></div>
-<div id="cap" aria-live="polite"><b></b><span></span></div></div>
-<div class="over">
-<header class="top"><b>Rinai</b><nav><a href="#aroma">Aroma</a><a href="#beli">Beli</a><a href="#prompt">Prompt</a></nav></header>
-<section class="pane hero"><div><h1>Palung, parfum dari laut dalam</h1><p>Asin, gelap, lalu hangat. Dibuat untuk pria, enak dipakai siapa saja.</p><button class="buy" data-buy>Lihat ukuran</button></div></section>
-<section class="pane" id="aroma"><div><h2>Makin lama makin dalam</h2><dl><div><dt>Permukaan, semprotan pertama</dt><dd>Garam laut, bergamot</dd></div><div><dt>Arus, setelah 20 menit</dt><dd>Lada hitam, rumput laut</dd></div><div><dt>Dasar, sampai malam</dt><dd>Akar wangi, kayu asap</dd></div></dl></div></section>
-<section class="pane" id="beli"><div><h2>50 ml<br>Rp489.000</h2><p>Kaca tebal, tutup logam, bisa diisi ulang. Merek, produk, dan harga ini rekaan untuk demo.</p><button class="buy" data-add>Masukkan keranjang</button></div></section>
-</div>
-<div id="bar" style="position:sticky;bottom:0;height:0;z-index:3"><div class="hud">
-<div class="row"><span class="pill"><span id="no">12</span><small>/12</small></span><i></i><button id="snd" aria-pressed="false">Suara</button><button id="prev" aria-label="Keyword sebelumnya">←</button><button id="play">Putar</button><button id="next" aria-label="Keyword berikutnya">→</button><span class="pill x"><span id="fps">60</span> <small>fps</small></span></div>
-<div class="bars" id="bars"></div></div></div>
+<header id="top"><a class="mark" href="#awal">Palung</a><nav><a class="opt" href="#aroma">Aroma</a><a class="opt" href="#botol">Botol</a><a href="#beli">Beli</a><button id="open" aria-haspopup="dialog">Keranjang (<span id="count">0</span>)</button></nav></header>
+<main>
+<section class="hero" id="awal"><picture><source media="(max-aspect-ratio:9/10)" srcset="img/hero-hp.jpg"><img src="img/hero.jpg" alt="Botol parfum Palung berdiri di atas batu basalt basah di tepi laut mendung"></picture>
+<div class="say"><h1>Laut, setelah badai reda</h1><p>Garam yang mengering di kulit, lada hitam, lalu akar wangi yang tinggal sampai malam.</p>
+<div class="act"><a class="btn light" href="#beli">Beli, Rp489.000</a><a href="#aroma">Kenali aromanya</a></div></div></section>
+
+<style>
+#aroma{background:var(--basalt);color:#f1efeb}
+.intro{padding:clamp(56px,8vw,120px) var(--gut) clamp(32px,4vw,56px);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px 6vw;align-items:end}.intro p{max-width:46ch;color:var(--mist)}
+#aroma>img{width:100%;height:auto;max-height:86vh;object-fit:cover}
+.notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 4vw;padding:clamp(28px,3.4vw,48px) var(--gut) clamp(56px,8vw,120px)}
+.notes span{color:#e0b165;font-size:16px}.notes h3{font:400 clamp(24px,2.3vw,31px)/1.2 var(--disp);margin:4px 0 10px}.notes p{color:var(--mist);max-width:34ch}.crop{display:none}
+@media(max-width:760px){.intro{grid-template-columns:minmax(0,1fr)}#aroma>img{display:none}.notes{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:0}.crop{display:block;height:68vw;margin:0 calc(-1*var(--gut)) 18px;background:url(img/bahan.jpg) no-repeat;background-size:255% auto}}
+</style>
+<section id="aroma"><div class="intro"><h2>Tiga tahap, dari permukaan ke dasar</h2><p>Aromanya tidak datang sekaligus. Yang segar menguap lebih dulu, yang berat tinggal paling lama di kulit.</p></div>
+<img src="img/bahan.jpg" alt="Bergamot dan garam laut, lada hitam dan rumput laut, akar wangi dan kayu cedar di atas batu" loading="lazy">
+<div class="notes">
+<div><div class="crop" style="background-position:0 45%"></div><span>Saat disemprot</span><h3>Bergamot, garam laut</h3><p>Terang dan asin, seperti angin pertama saat jendela dibuka.</p></div>
+<div><div class="crop" style="background-position:47% 50%"></div><span>Setelah 20 menit</span><h3>Lada hitam, rumput laut</h3><p>Lebih kering dan sedikit pedas. Di sini karakternya mulai terasa.</p></div>
+<div><div class="crop" style="background-position:98% 45%"></div><span>Sampai malam</span><h3>Akar wangi, cedar hangus</h3><p>Kayu, tanah, dan asap tipis. Dekat di kulit, tidak memenuhi ruangan.</p></div>
+</div></section>
+
+<style>
+.wear{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--mist)}
+.wear img{width:100%;height:100%;object-fit:cover;max-height:940px}
+.wear>div{align-self:center;padding:clamp(44px,6vw,96px) var(--gut)}.wear p{max-width:44ch;margin-top:20px}
+.wear dl{margin-top:34px;max-width:480px}.wear dl div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;border-top:1px solid #8e989c;padding:14px 0}dt{font-weight:600}
+@media(max-width:760px){.wear{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="wear"><img src="img/pakai.jpg" alt="Pria berkemeja linen abu gelap memegang botol Palung di tepi laut" loading="lazy">
+<div><h2>Dibuat untuk pria, enak dipakai siapa saja</h2><p>Tidak manis dan tidak menusuk. Di kulit yang hangat garamnya lebih terasa, di kulit yang kering kayunya lebih dulu muncul. Pasanganmu mungkin akan ikut memakainya.</p>
+<dl><div><dt>Berapa banyak</dt><dd>Dua semprot: satu di leher, satu di pergelangan tangan.</dd></div><div><dt>Kapan</dt><dd>Kantor, perjalanan, dan malam yang sejuk.</dd></div><div><dt>Hindari</dt><dd>Menggosok pergelangan. Biarkan kering sendiri.</dd></div></dl></div></section>
+
+<style>
+.made{background:#202225;color:#f1efeb;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+.made>div{align-self:center;padding:clamp(48px,6vw,96px) var(--gut)}.made img{width:100%;height:100%;object-fit:cover;max-height:1000px}
+.made ul{list-style:none;margin:32px 0 0;padding:0;max-width:500px}.made li{border-top:1px solid #4b5054;padding:16px 0;color:var(--mist)}.made b{display:block;color:#fff;font:400 23px/1.25 var(--disp)}
+@media(max-width:760px){.made{grid-template-columns:minmax(0,1fr)}.made img{order:-1}}
+</style>
+<section class="made" id="botol"><div><h2>Berat di tangan, sederhana di meja</h2><ul>
+<li><b>Dasar kaca padat 18 mm</b>Botol berdiri mantap dan cahaya jatuh ke meja lewat cairannya.</li>
+<li><b>Tutup aluminium hitam</b>Dianodisasi matte supaya tidak mudah meninggalkan sidik jari.</li>
+<li><b>Bisa diisi ulang</b>Leher bajanya bisa dibuka. Simpan botolnya, beli isinya saja.</li></ul></div>
+<img src="img/detail.jpg" alt="Detail tutup aluminium hitam, leher baja, dan bahu kaca tebal dengan tetes air" loading="lazy"></section>
+
+<style>
+#beli{background:linear-gradient(#cfcdca,#cbc9c5);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+#beli>img{width:100%;height:100%;object-fit:cover;max-height:1000px;-webkit-mask:linear-gradient(90deg,#000 86%,#0000);mask:linear-gradient(90deg,#000 86%,#0000)}
+.panel{align-self:center;padding:clamp(44px,5vw,88px) var(--gut) clamp(44px,5vw,88px) 2vw;max-width:600px}
+.panel>p{margin-top:12px;max-width:44ch}.price{font:400 34px/1.2 var(--disp)!important;margin:22px 0 20px!important}
+fieldset{border:0;margin:0 0 18px;padding:0;display:grid;gap:8px}legend{font-weight:600;margin-bottom:8px}
+.opt2{display:flex;align-items:center;gap:12px;border:1px solid #9a9893;border-radius:2px;padding:13px 16px;cursor:pointer}.opt2:has(:checked){border-color:var(--ink);background:#fff8;box-shadow:inset 0 0 0 1px var(--ink)}
+.opt2 input{accent-color:var(--ink);width:18px;height:18px;margin:0}.opt2 span{flex:1}
+.buy{display:flex;gap:10px}.buy .btn{flex:1}.qty{display:flex;align-items:center;border:1px solid var(--ink);border-radius:2px}.qty button{border:0;background:none;width:44px;height:50px;font-size:20px}.qty output{min-width:24px;text-align:center;font-weight:600}
+details{border-top:1px solid #9a9893}details:first-of-type{margin-top:26px}details:last-of-type{border-bottom:1px solid #9a9893}summary{cursor:pointer;padding:14px 0;font-weight:600}details p{padding-bottom:16px;max-width:52ch}
+@media(max-width:760px){#beli{grid-template-columns:minmax(0,1fr)}#beli>img{-webkit-mask:linear-gradient(#000 88%,#0000);mask:linear-gradient(#000 88%,#0000)}.panel{padding:10px var(--gut) 56px}}
+</style>
+<section id="beli"><img src="img/kemasan.jpg" alt="Botol Palung 50 ml di samping kotak kertas hitam" loading="lazy">
+<form class="panel" id="form"><h2>Palung<br>eau de parfum</h2><p>Garam laut, lada hitam, akar wangi. Dikirim dalam kotak kertas tebal tanpa plastik.</p>
+<p class="price" id="price">Rp489.000</p>
+<fieldset><legend>Ukuran</legend>
+<label class="opt2"><input type="radio" name="size" id="s50" value="50" checked><span>Botol 50 ml</span>Rp489.000</label>
+<label class="opt2"><input type="radio" name="size" id="s51" value="isi"><span>Isi ulang 50 ml</span>Rp349.000</label>
+<label class="opt2"><input type="radio" name="size" id="s5" value="5"><span>Coba dulu, 5 ml</span>Rp69.000</label></fieldset>
+<div class="buy"><div class="qty"><button type="button" id="less" aria-label="Kurangi jumlah">−</button><output id="qty">1</output><button type="button" id="more" aria-label="Tambah jumlah">+</button></div><button class="btn dark" type="submit">Masukkan keranjang</button></div>
+<details><summary>Kalau ternyata tidak cocok</summary><p>Mulai dari ukuran 5 ml. Pakai di kulit seharian, karena aroma di kertas dan di kulit bisa jauh berbeda.</p></details>
+<details><summary>Cara menyimpan</summary><p>Jauhkan dari matahari langsung dan kamar mandi yang lembap. Laci atau lemari sudah cukup.</p></details>
+</form></section>
 </main>
 
 <style>
-#prompt{padding:clamp(48px,7vw,100px) max(5vw,18px)}.in{max-width:1240px;margin:auto}
-#prompt h2{font:800 clamp(46px,6vw,84px)/.9 var(--disp);text-transform:uppercase;margin-bottom:16px;max-width:15ch}
-.lead{max-width:60ch;margin-bottom:32px!important}
-.ask{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);margin:0 calc(-1*max(5vw,18px)) 44px}
-.ask>div{padding:28px max(5vw,18px)}.ask>div:first-child{background:#1d62ee}.ask>div+div{background:var(--teal)}
-.ask h3{font-size:17px;margin-bottom:12px}.ask blockquote{margin:0;font-size:23px;line-height:1.3;font-weight:600}
-pre{white-space:pre-wrap;font:16px/1.55 var(--body);margin:0 0 18px;max-height:360px;overflow:auto}
-#copy{border:0;background:var(--amb);color:#1d0d00;border-radius:4px;min-height:48px;padding:0 24px;font-weight:700}
-ol{list-style:none;margin:0;padding:0;columns:2;column-gap:52px}li{break-inside:avoid;border-top:1px solid #2b5c5f}
-li button{display:block;width:100%;text-align:left;border:0;background:none;padding:15px 0}li b{display:block;font-size:21px;line-height:1.25;margin-bottom:3px}li button:hover b,li.on b{color:var(--amb)}
-footer{background:#031012;padding:22px max(5vw,18px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}footer a{color:inherit;padding:8px 0}
-@media(max-width:760px){ol{columns:1}.ask{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--basalt);color:var(--mist);padding:clamp(44px,5vw,72px) var(--gut) 30px}footer .mark{font-size:clamp(34px,8.4vw,124px);line-height:1;color:#f1efeb;font-weight:300;letter-spacing:.2em;margin-right:-.2em}
+footer div{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between;margin-top:34px;font-size:15px}
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(440px,100vw);height:100dvh;max-height:none;max-width:none;background:var(--pale);color:var(--ink)}dialog::backdrop{background:#0f1214a6}
+dialog[open]{display:flex;flex-direction:column;animation:in .3s cubic-bezier(.2,.8,.2,1)}@keyframes in{from{transform:translateX(60px);opacity:0}}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:14px 22px}.dh h2{font-size:27px}.dh button{border:0;background:none;min-height:44px;padding:0 4px;text-decoration:underline;text-underline-offset:4px}
+#items{flex:1;overflow:auto;padding:0 22px}.it{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:14px;padding:16px 0;border-top:1px solid #bdbab4;align-items:center}
+.it i{display:block;height:92px;background:url(img/kemasan.jpg) 76% 62%/255% auto}.it .qty{border-color:#9a9893;width:max-content;margin-top:8px}.it .qty button{width:44px;height:40px}
+.df{padding:18px 22px 24px;border-top:1px solid var(--ink)}.df p{display:flex;justify-content:space-between;font-weight:600;font-size:19px;margin-bottom:14px}.df .btn{width:100%}.df small{display:block;margin-top:12px;font-size:14px}
 </style>
-<section id="prompt"><div class="in"><h2>“Epik” itu harapan, bukan prompt</h2>
-<p class="lead">Adegannya dikunci: botol, kamera, dan judulnya sama dari awal sampai akhir. Yang berubah hanya satu keyword per tahap. Prompt di bawah mengikuti keyword yang sedang menyala.</p>
-<div class="ask"><div><h3>Kamu mintanya gini</h3><blockquote>“Bikin landing page parfum pria yang epik.”</blockquote></div><div><h3 id="ph"></h3><pre id="pt" tabindex="0"></pre><button id="copy">Salin prompt</button></div></div>
-<ol id="list"></ol></div></section>
-<footer><span>Rinai dan Palung adalah merek contoh.</span><a href="#demo">Kembali ke atas</a></footer>
+<footer><p class="mark">Palung</p><div><span>Merek, produk, dan harga di halaman ini rekaan. Foto dibuat dengan AI.</span><a href="#awal">Kembali ke atas</a></div></footer>
+<dialog id="cart" aria-labelledby="ct"><div class="dh"><h2 id="ct">Keranjang</h2><button id="close">Tutup</button></div><div id="items"></div>
+<div class="df"><p><span>Total</span><span id="total"></span></p><button class="btn dark" id="pay">Lanjut ke pembayaran</button><small id="msg" role="status">Ongkos kirim dihitung setelah alamat diisi.</small></div></dialog>
 
-<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
 <script>{
-const K=[
-['Gerstner Waves','Lembaran biru jadi lautan','Laut dari 6 gelombang Gerstner beda arah, panjang 1,7 sampai 14 meter, total steepness di bawah 0,8.'],
-['Buoyancy','Botolnya ikut terombang-ambing','Tinggi dan kemiringan botol dibaca dari rumus ombak yang sama, di titik botol berada.'],
-['Jacobian Foam','Tiap puncak ombak berbuih','Buih muncul hanya saat determinan Jacobian turun, yaitu saat permukaan air saling merapat.'],
-['PBR Materials','Plastik jadi kaca basah','Botol MeshPhysicalMaterial: transmission 1, ior 1.5, roughness 0.02. Tutup logam gelap, karang basah.'],
-['Subsurface Glow','Cairannya menyala dari dalam','Cairan jingga lebih terang di tengah, dan cahayanya memantul ke air di sekitar botol.'],
-['GPU Instancing','Satu karang jadi gugusan','Satu geometri karang digambar 34 kali lewat InstancedMesh. Jalur tengah dibiarkan kosong.'],
-['Depth Absorption','Lautnya punya kedalaman','Air tipis di puncak ombak berwarna toska, air tebal hampir hitam.'],
-['Raymarched Clouds','Badainya datang','Awan volumetrik 14 langkah raymarching, cahaya redup dari cakrawala, kabut menelan karang jauh.'],
-['GPU Particles','Hujan turun, air memercik','1.400 garis hujan miring dan 260 percikan di garis air botol, semua bergerak di vertex shader.'],
-['Fractal Lightning','Petirnya membelah langit','Petir midpoint displacement 6 tingkat dengan cabang. Satu kilat tiap 3 detik atau lebih, meredup halus.'],
-['Voronoi Fracture','Karangnya pecah berkeping','Pilar karang dibelah jadi 34 sel Voronoi, meledak, lalu melayang mengelilingi botol.'],
-['Inverse Kinematics','Tentakelnya meraih botol','4 tentakel, 26 sendi, solver FABRIK. Ujungnya mengejar botol dan sedikit mengikuti kursor.']];
-const $=i=>document.getElementById(i),demo=$('demo'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-let cur=12,from=12,wipe=1,timer=0,now=0,ct=0;const act=Array(13).fill(-99);
-$('bars').innerHTML=K.map((x,i)=>`<button data-s="${i+1}" aria-label="${x[0]}" title="${x[0]}"></button>`).join('');
-$('list').innerHTML=K.map((x,i)=>`<li><button data-s="${i+1}"><b>${x[0]}</b>${x[2]}</button></li>`).join('');
-const text=n=>`Buat landing page parfum pria "Palung" yang tetap nyaman untuk unisex. HTML + Three.js.
-Adegan: botol parfum terapung di tengah laut, kamera rendah dekat air, judul raksasa berdiri di belakang botol.
-Kunci botol, kamera, dan judul di semua tahap. Mulai dari versi polos seperti mainan plastik.
-
-${K.slice(0,n).map((x,i)=>`Tahap ${i+1}, ${x[0]}: ${x[2]}`).join('\n')}
-
-Tiap pergantian tahap pakai sapuan garis cahaya dari kiri ke kanan.
-Kerjakan satu tahap, tunjukkan hasilnya, baru lanjut.
-Batasan: turunkan resolusi otomatis kalau fps turun, teks tetap terbaca, hormati prefers-reduced-motion.`;
-function say(a,b){const c=$('cap').children;c[0].textContent=a;c[1].textContent=b}
-function paint(){$('no').textContent=cur;document.querySelectorAll('#bars button,#list li').forEach((b,i)=>b.classList.toggle('on',i%12<cur));
- $('prev').disabled=!cur;$('next').disabled=cur>11;$('pt').textContent=text(cur||1);$('ph').textContent=`Coba minta begini (${cur||1} keyword)`}
-function go(n,a,b){n=Math.max(0,Math.min(12,n));from=cur;cur=n;wipe=calm||from===n?1:0;if(n>from)for(let i=from+1;i<=n;i++)act[i]=calm?-99:now+.35;
- demo.classList.remove('done');say(a||(n?K[n-1][0]:'Dapetnya gini'),b||(n?K[n-1][1]:'“Bikin yang epik”'));paint()}
-function stop(){clearTimeout(timer);timer=0;$('play').textContent='Putar'}
-function finish(){stop();demo.classList.add('done')}
-function run(){stop();if(cur!==12)go(12);demo.classList.remove('done');say('Kamu mintanya gini','');$('play').textContent='Lewati';let i=-1;
- const f=()=>{i++;if(i>12)return finish();go(i);timer=setTimeout(f,i===12?4200:i?2300:2600)};timer=setTimeout(f,2300)}
-$('play').onclick=()=>{if(timer){stop();if(cur<12)go(12);finish()}else{scrollTo({top:0});run()}};
-const manual=n=>{stop();go(n);if(n===12)timer=setTimeout(finish,3200)};
-$('prev').onclick=()=>manual(cur-1);$('next').onclick=()=>manual(cur+1);
-document.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(b){manual(+b.dataset.s);if(b.closest('#list'))scrollTo({top:0})}});
-$('copy').onclick=async()=>{let ok=1;try{await navigator.clipboard.writeText($('pt').textContent)}catch(e){ok=0;getSelection().selectAllChildren($('pt'))}$('copy').textContent=ok?'Tersalin':'Teks sudah dipilih, tekan salin';clearTimeout(ct);ct=setTimeout(()=>$('copy').textContent='Salin prompt',2200)};
-document.querySelector('[data-buy]').onclick=()=>$('beli').scrollIntoView();
-document.querySelector('[data-add]').onclick=e=>{e.target.textContent='Sudah di keranjang (demo)'};
-// suara disintesis: ombak, hujan, guntur
-let A=null,thunder=()=>{};
-$('snd').onclick=async()=>{try{if(!A){A=new AudioContext();const n=A.sampleRate*4,b=A.createBuffer(1,n,A.sampleRate),d=b.getChannelData(0);let l=0;for(let i=0;i<n;i++){l=(l+.02*(Math.random()*2-1))/1.02;d[i]=l*3.2}
- const src=(type,f,g,loop=true)=>{const s=A.createBufferSource(),q=A.createBiquadFilter(),v=A.createGain();s.buffer=b;s.loop=loop;q.type=type;q.frequency.value=f;v.gain.value=g;s.connect(q).connect(v).connect(A.destination);s.start();return[s,v,q]};
- const w=src('lowpass',520,.55),o=A.createOscillator(),og=A.createGain();o.frequency.value=.13;og.gain.value=.3;o.connect(og).connect(w[1].gain);o.start();const rn=src('highpass',1800,0);
- setInterval(()=>rn[1].gain.setTargetAtTime(cur>8?1.1:0,A.currentTime,.4),300);
- thunder=()=>{if(A.state!=='running')return;const[s,v,q]=src('lowpass',170,0,false),t=A.currentTime+.35;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(2.2,t+.06);v.gain.exponentialRampToValueAtTime(.001,t+2.8);s.stop(t+3)}}
- else if(A.state==='running')await A.suspend();else await A.resume();const on=A.state==='running';$('snd').setAttribute('aria-pressed',on);$('snd').textContent=on?'Suara nyala':'Suara'}catch(e){$('snd').textContent='Suara tidak didukung'}};
-
-function world(){
- const T=THREE;T.ColorManagement.legacyMode=false;
- const cv=$('cv'),R=new T.WebGLRenderer({canvas:cv,antialias:true,powerPreference:'high-performance'});
- R.outputEncoding=T.sRGBEncoding;R.toneMapping=T.ACESFilmicToneMapping;
- const C=h=>new T.Color(h),V3=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),sc=new T.Scene(),cam=new T.PerspectiveCamera(35,1,.1,400);
- let sd=7;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
- // tekstur noise
- const nd=new Uint8Array(256*256*4),rr=new Uint8Array(65536).map(()=>rnd()*256);for(let y=0;y<256;y++)for(let x=0;x<256;x++){const i=y*256+x;nd[i*4]=rr[i];nd[i*4+1]=rr[((y-17)&255)*256+((x-37)&255)];nd[i*4+3]=255}
- const nt=new T.DataTexture(nd,256,256);nt.wrapS=nt.wrapT=T.RepeatWrapping;nt.minFilter=nt.magFilter=T.LinearFilter;nt.needsUpdate=true;
- const WV=[[1,.3,.17,14],[.6,-.8,.15,9],[-.4,.9,.13,6],[.9,.7,.12,3.9],[-.8,.3,.1,2.6],[.2,-1,.09,1.7]].map(([x,z,s,l])=>{const m=Math.hypot(x,z),k=Math.PI*2/l;return{x:x/m,z:z/m,s,k,w:Math.sqrt(9.8*k)*.62}});
- const U={t:{value:0},nt:{value:nt},storm:{value:1},wave:{value:1},foam:{value:1},pbr:{value:1},deep:{value:1},glow:{value:1},flash:{value:0},fx:{value:0},bp:{value:V3()},bi:{value:new T.Matrix4}};
- const LIB=`uniform sampler2D nt;uniform float t,storm,wave,foam,pbr,deep,glow,flash,fx;uniform vec3 bp;
- float n3(vec3 x){vec3 p=floor(x),f=fract(x);f=f*f*(3.-2.*f);vec2 u=(p.xy+vec2(37.,17.)*p.z)+f.xy;vec2 r=texture2D(nt,(u+.5)/256.).yx;return mix(r.x,r.y,f.z);}
- float n2(vec2 x){vec2 p=floor(x),f=fract(x);f=f*f*(3.-2.*f);return texture2D(nt,(p+f+.5)/256.).x;}
- vec3 lite(vec3 d){float y=max(d.y,0.);vec3 a=mix(vec3(.42,.72,.96),vec3(.09,.36,.86),pow(y,.6));
-  vec3 b=mix(vec3(.15,.235,.24),vec3(.012,.026,.034),smoothstep(0.,.42,y));b+=vec3(.22,.29,.31)*flash*(.2+.8*exp(-abs(d.x-fx)*3.5));return mix(a,b,storm);}`;
- const TM='\n#include <tonemapping_fragment>\n#include <encodings_fragment>\n';
- const sky=new T.Mesh(new T.SphereGeometry(200,48,24),new T.ShaderMaterial({uniforms:U,side:1,depthWrite:false,vertexShader:'varying vec3 d;void main(){d=(modelMatrix*vec4(position,1.)).xyz-cameraPosition;gl_Position=projectionMatrix*viewMatrix*modelMatrix*vec4(position,1.);}',
- fragmentShader:LIB+`varying vec3 d;float fb(vec3 p){return n3(p)*.52+n3(p*2.03+3.1)*.27+n3(p*4.1+7.7)*.14+n3(p*8.3)*.07;}
- void main(){vec3 r=normalize(d),c=lite(r);
- if(r.y>.0){ if(storm<.5){vec2 q=r.xz/(r.y+.16)*1.5;float m=n2(q*1.1+4.)*.6+n2(q*2.3)*.4;c=mix(c,vec3(1.),smoothstep(.56,.6,m)*smoothstep(.03,.1,r.y));}
- else{float h=max(r.y,.045),s=.62/h,tt=4.6/h+s*fract(sin(dot(gl_FragCoord.xy,vec2(12.98,78.2)))*43758.5),a=0.;vec3 o=vec3(0.);
- for(int i=0;i<14;i++){vec3 p=r*tt;p.xz+=vec2(t*.35,t*.12);p*=.2;float e=smoothstep(.40,.74,fb(p));
- if(e>.01){float l=clamp((e-smoothstep(.40,.74,n3(p+vec3(-.35,.5,-.6))*.62+n3((p+vec3(-.35,.5,-.6))*2.)*.3))*1.2+.28,0.,1.);
- vec3 k=mix(vec3(.012,.02,.025),vec3(.17,.25,.265),l*l);k+=vec3(.42,.55,.62)*flash*exp(-abs(r.x-fx)*4.)*(.35+l);e*=.42*(1.-a);o+=k*e;a+=e;}tt+=s;if(a>.97)break;}
- float fd=smoothstep(.02,.2,r.y);c=mix(c,o+c*(1.-a),fd);} }
- gl_FragColor=vec4(c,1.);${TM}}`}));sky.renderOrder=-2;sky.frustumCulled=false;sc.add(sky);
- // laut
- const gx=230,gz=250,gp=[],gi=[];for(let j=0;j<=gz;j++){const v=j/gz,z=9.5-150*Math.pow(v,2.5);for(let i=0;i<=gx;i++){const u=i/gx*2-1;gp.push(u*(5.5+(12-z)*.95),0,z);if(i<gx&&j<gz){const a=j*(gx+1)+i,b=a+gx+1;gi.push(a,a+1,b,a+1,b+1,b)}}}
- const og=new T.BufferGeometry();og.setAttribute('position',new T.Float32BufferAttribute(gp,3));og.setIndex(gi);
- const sea=new T.Mesh(og,new T.ShaderMaterial({uniforms:U,vertexShader:`uniform float t,wave;varying vec3 w,n;varying float J,H;
- void main(){vec3 p=(modelMatrix*vec4(position,1.)).xyz,o=p;float xx=0.,zz=0.,xz=0.,nx=0.,nz=0.,ny=0.,f,s,c;float far=1.-smoothstep(25.,110.,-p.z);
- ${WV.map(v=>`f=${v.k.toFixed(4)}*(${v.x.toFixed(4)}*p.x+${v.z.toFixed(4)}*p.z)-${v.w.toFixed(4)}*t;s=sin(f);c=cos(f);o+=vec3(${(v.x*v.s/v.k).toFixed(4)}*c,${(v.s/v.k).toFixed(4)}*s,${(v.z*v.s/v.k).toFixed(4)}*c)*wave*far;xx-=${(v.x*v.x*v.s).toFixed(4)}*s;zz-=${(v.z*v.z*v.s).toFixed(4)}*s;xz-=${(v.x*v.z*v.s).toFixed(4)}*s;nx-=${(v.x*v.s).toFixed(4)}*c;nz-=${(v.z*v.s).toFixed(4)}*c;ny+=${v.s.toFixed(4)}*s;`).join('\n')}
- J=(1.+xx)*(1.+zz)-xz*xz;n=normalize(vec3(nx,1.-ny,nz)*vec3(wave*far,1.,wave*far));w=o;H=o.y;gl_Position=projectionMatrix*viewMatrix*vec4(o,1.);}`,
- fragmentShader:LIB+`uniform mat4 bi;varying vec3 w,n;varying float J,H;
- void main(){vec3 q=(bi*vec4(w,1.)).xyz;if(abs(q.x)<.92&&abs(q.z)<.42&&q.y>-.5)discard;
- vec3 v=cameraPosition-w;float D=length(v);v/=D;vec3 c;
- if(pbr<.5){float b=n2(w.xz*.45+t*.1)*.6+n2(w.xz*1.1-t*.13)*.4;c=vec3(.0,.13,.86);c=mix(c,mix(vec3(.0,.03,.5),vec3(.0,.33,1.),step(.5,b+H*.25)),wave*step(.08,abs(b+H*.25-.5)));}
- else{float dt=1./(1.+D*.07);vec2 a=w.xz;float e=.07;
- #define HH(p) (n2((p)*1.7+t*.55)*.5+n2((p)*3.9-t*.8)*.26+n2((p)*8.3+t*1.1)*.13+n2((p)*17.)*.05)
- float h0=HH(a),hx=HH(a+vec2(e,0.)),hz=HH(a+vec2(0.,e));vec3 N=normalize(n+vec3(h0-hx,0.,h0-hz)*2.6*dt*wave);
- float nv=max(dot(N,v),.02),F=.02+.98*pow(1.-nv,5.);F=min(F,.75);vec3 r=reflect(-v,N);r.y=abs(r.y);
- float th=clamp(H*.75+.42+(h0-.45)*.5,0.,1.);
- vec3 body=mix(vec3(.004,.018,.036),vec3(.008,.03,.05),th);
- vec3 dp=mix(vec3(.002,.022,.028),vec3(.012,.17,.165),th*th);dp+=vec3(.03,.34,.29)*pow(th,4.)*(.35+.65*pow(1.-nv,2.));body=mix(body,dp,deep);if(storm<.5)body*=2.2;
- c=mix(body,lite(r),F);
- c+=mix(vec3(1.,.95,.85)*1.6,vec3(.5,.62,.65),storm)*pow(max(dot(r,normalize(vec3(-.45,.32,-.85))),0.),90.);
- vec3 L=bp+vec3(0.,.8,.1)-w;float dl=length(L);L/=dl;float g=glow/(1.+dl*dl*.42);c+=vec3(1.,.36,.06)*g*(.55*max(dot(N,L),0.)*(.25+th)+5.*pow(max(dot(r,L),0.),14.)*(F+.12));
- c+=vec3(.5,.7,.75)*flash*F*.8;}
- if(foam>.5){vec2 a=w.xz+n.xz*.6;float x1=1.-abs(2.*n2(a*1.5+n2(a*3.)*1.3)-1.),x2=1.-abs(2.*n2(a*3.7+n2(a*6.)*1.1+9.)-1.),fine=n2(a*13.)*.6+n2(a*29.)*.4;
- float web=pow(x1,7.)*.8+pow(x2,6.)*.55;float m=smoothstep(.80,.42,J+(n2(a*.8)-.5)*.5);
- vec2 bq=abs(q.xz)-vec2(.93,.43);float bd=length(max(bq,0.))+min(max(bq.x,bq.y),0.);float ring=smoothstep(.5,.0,bd-.08*fine)*pbr;
- float fo=clamp(web*(.12+m*1.5)+m*m*fine*1.1+ring*(.25+fine*.9)*.9,0.,1.);fo*=smoothstep(60.,14.,D);
- vec3 fc=pbr<.5?vec3(1.):mix(vec3(.8,.88,.9),vec3(.27,.36,.37),storm)*(.55+.5*fine)+vec3(1.,.42,.1)*glow*.55/(1.+pow(length(bp-w),2.)*.5)+flash*.25;c=mix(c,fc,fo*.92);}
- float fg=1.-exp(-D*mix(.0035,.024,storm)*mix(.5,1.,pbr));c=mix(c,lite(vec3(0.,.02,-1.)),fg);
- gl_FragColor=vec4(c,1.);${TM}}`}));sea.frustumCulled=false;sc.add(sea);
- const hgt=(x,z,t)=>{let px=x,pz=z,y=0,nx=0,nz=0;for(let k=0;k<3;k++){let dx=0,dz=0;y=nx=nz=0;for(const v of WV){const f=v.k*(v.x*px+v.z*pz)-v.w*t,c=Math.cos(f),a=v.s/v.k;dx+=v.x*a*c;dz+=v.z*a*c;y+=a*Math.sin(f);nx-=v.x*v.s*c;nz-=v.z*v.s*c}px=x-dx;pz=z-dz}return[y,nx,nz]};
- // lingkungan pantulan
- const env=(storm)=>{const s=new T.Scene(),u={...U,storm:{value:storm},flash:{value:0}};s.add(new T.Mesh(new T.SphereGeometry(50,32,16),new T.ShaderMaterial({uniforms:u,side:1,vertexShader:'varying vec3 d;void main(){d=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:LIB+`varying vec3 d;void main(){vec3 r=normalize(d);gl_FragColor=vec4(r.y>0.?lite(r)*1.5:vec3(.005,.05,.055),1.);}`})));
-  for(const[w,h,x,y,z,k]of[[5,26,-19,6,8,storm?5:3],[3,22,20,5,4,storm?3.2:3],[24,5,0,18,-10,storm?2.4:3]]){const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(.82*k,.96*k,k),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);s.add(m)}
-  const g=new T.PMREMGenerator(R),r=g.fromScene(s,.01).texture;return r};
- const eD=env(0),eS=env(1);
- sc.fog=new T.FogExp2('#fff',.02);
- const key=new T.DirectionalLight('#fff',1),hemi=new T.HemisphereLight('#fff','#5a7bb0',1),amb=new T.PointLight('#ff8a2a',0,9,1.6),fl=new T.DirectionalLight('#cfe8ff',0);fl.position.set(-6,9,-8);sc.add(key,key.target,hemi,amb,fl);
- const wet=(m,s,a)=>{m.onBeforeCompile=o=>{o.uniforms.nt=U.nt;o.vertexShader=o.vertexShader.replace('void main() {','varying vec3 vL;void main() {vL=position;');
-  o.fragmentShader=o.fragmentShader.replace('void main() {',`uniform sampler2D nt;varying vec3 vL;float n3(vec3 x){vec3 p=floor(x),f=fract(x);f=f*f*(3.-2.*f);vec2 u=(p.xy+vec2(37.,17.)*p.z)+f.xy;vec2 r=texture2D(nt,(u+.5)/256.).yx;return mix(r.x,r.y,f.z);}float bb(vec3 p){return n3(p)*.5+n3(p*2.2)*.28+n3(p*5.)*.14+n3(p*11.)*.08;}
-  void main() {`).replace('#include <normal_fragment_maps>',`{vec3 p=vL*${s.toFixed(2)};float b=bb(p);normal=normalize(normal+(vec3(b)-vec3(bb(p+vec3(.09,0.,0.)),bb(p+vec3(0.,.09,0.)),bb(p+vec3(0.,0.,.09))))*${a.toFixed(2)});}`)};m.customProgramCacheKey=()=>'w'+s+a;return m};
- // karang
- const toy=new T.MeshLambertMaterial({color:C('#17b34a'),flatShading:true}),stone=wet(new T.MeshStandardMaterial({color:C('#27312f'),roughness:.42}),3.2,2.6),toy2=new T.MeshLambertMaterial({color:C('#8a8f96'),flatShading:true}),stone2=wet(new T.MeshStandardMaterial({color:C('#2b3432'),roughness:.4}),2.2,2.2);
- const rg=new T.IcosahedronGeometry(1,7);{const p=rg.attributes.position,v=V3(),f=(x,y,z)=>Math.sin(x*3.1+y*1.7)*Math.sin(y*2.3+z*2.9)*Math.sin(z*3.3+x*1.3);for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const s=1+.42*f(v.x,v.y,v.z)+.2*f(v.x*2.3+1,v.y*1.1,v.z*2.3)+.08*f(v.x*5,v.y*5+2,v.z*5);v.multiplyScalar(s);const k=1-.42*Math.max(0,v.y);p.setXYZ(i,v.x*k,v.y*1.55,v.z*k)}rg.computeVertexNormals();
-  const m=new Map,n=rg.attributes.normal;for(let i=0;i<p.count;i++){const k=[p.getX(i),p.getY(i),p.getZ(i)].map(x=>x.toFixed(3)).join();const o=m.get(k)||m.set(k,V3()).get(k);o.x+=n.getX(i);o.y+=n.getY(i);o.z+=n.getZ(i)}for(let i=0;i<p.count;i++){const o=m.get([p.getX(i),p.getY(i),p.getZ(i)].map(x=>x.toFixed(3)).join()).clone().normalize();n.setXYZ(i,o.x,o.y,o.z)}}
- const RN=34,rocks=new T.InstancedMesh(rg,stone,RN);{const o=new T.Object3D;for(let i=0;i<RN;i++){const s=i%2?1:-1,z=i?-9-Math.pow(rnd(),1.4)*62:-15,x=s*(5.2+(-z-8)*.24+rnd()*(3+-z*.42)),h=i?.7+rnd()*1.5+(-z)*.055:2.1;o.position.set(i?x:-8.5,-.5,z);o.scale.set(h*(.7+rnd()*.5),h*(.8+rnd()*.9),h*(.7+rnd()*.5));o.rotation.set(0,rnd()*6,(rnd()-.5)*.25);o.updateMatrix();rocks.setMatrixAt(i,o.matrix)}}rocks.frustumCulled=false;sc.add(rocks);
- // pilar Voronoi
- const SH=[],PG=new T.Group();sc.add(PG);{const pl=[];for(let i=0;i<9;i++){const a=i/9*6.283+rnd()*.3;pl.push([V3(Math.cos(a),.09+rnd()*.12,Math.sin(a)).normalize(),1.02+rnd()*.24])}pl.push([V3(.25,1,.1).normalize(),4.1],[V3(-.5,.8,.2).normalize(),3.75],[V3(0,-1,0),1.6]);
-  const S=[];while(S.length<34){const p=V3((rnd()-.5)*2.4,rnd()*5.6-1.6,(rnd()-.5)*2.4);if(pl.every(([n,d])=>n.dot(p)<d))S.push(p)}
-  S.forEach((s,si)=>{const P=pl.map(([n,d])=>[n,d-n.dot(s)]);S.map((q,j)=>[q,j,q.distanceTo(s)]).filter(a=>a[1]!==si).sort((a,b)=>a[2]-b[2]).slice(0,17).forEach(([q])=>{const n=q.clone().sub(s),l=n.length();P.push([n.divideScalar(l),l/2])});
-   const F=P.map(()=>[]),m=new T.Matrix3,v=V3();for(let a=0;a<P.length;a++)for(let b=a+1;b<P.length;b++)for(let c=b+1;c<P.length;c++){const A=P[a][0],B=P[b][0],D=P[c][0];m.set(A.x,A.y,A.z,B.x,B.y,B.z,D.x,D.y,D.z);if(Math.abs(m.determinant())<1e-4)continue;v.set(P[a][1],P[b][1],P[c][1]).applyMatrix3(m.invert());if(P.every(([n,d])=>n.dot(v)<=d+1e-4)){const w=v.clone();F[a].push(w);F[b].push(w);F[c].push(w)}}
-   const o=[],nn=[];F.forEach((f,i)=>{if(f.length<3)return;const n=P[i][0],c=f.reduce((a,b)=>a.add(b),V3()).divideScalar(f.length),x=f[0].clone().sub(c).normalize(),y=n.clone().cross(x);f.sort((a,b)=>Math.atan2(a.clone().sub(c).dot(y),a.clone().sub(c).dot(x))-Math.atan2(b.clone().sub(c).dot(y),b.clone().sub(c).dot(x)));for(let k=0;k<f.length;k++)for(const q of[c,f[k],f[(k+1)%f.length]]){o.push(q.x,q.y,q.z);nn.push(n.x,n.y,n.z)}});
-   const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(o,3));g.setAttribute('normal',new T.Float32BufferAttribute(nn,3));const M=new T.Mesh(g,stone2);PG.add(M);
-   const an=rnd()*6.283,far=rnd();SH.push({M,s,to:V3(Math.cos(an)*(2.5+far*3.4),1.5+rnd()*3.9,-2.6+Math.sin(an)*2.4-far*1.5),sp:V3(rnd()-.5,rnd()-.5,rnd()-.5),k:.16+rnd()*.3,ph:rnd()*6})})}
- // botol
- const B=new T.Group();sc.add(B);
- const rb=(w,h,d,r,n=40)=>{const g=new T.BoxGeometry(w,h,d,n,n,n),p=g.attributes.position,q=g.attributes.normal,v=V3(),c=V3(),H=V3(w/2-r,h/2-r,d/2-r),L=H.clone().negate();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);c.copy(v).clamp(L,H);v.sub(c).normalize();q.setXYZ(i,v.x,v.y,v.z);v.multiplyScalar(r).add(c);p.setXYZ(i,v.x,v.y,v.z)}return g};
- const gA=new T.MeshPhysicalMaterial({transmission:1,ior:1.5,thickness:.45,roughness:.02,color:C('#f4fffd'),attenuationColor:C('#9fe0d8'),attenuationDistance:4,envMapIntensity:1.5}),pA=new T.MeshLambertMaterial({color:C('#3d8bff')}),pB=new T.MeshLambertMaterial({color:C('#ff7a1a')}),pC=new T.MeshLambertMaterial({color:C('#22252c')});
- const body=new T.Mesh(rb(1.9,2.35,.92,.17),gA);body.position.y=.62;
- const lA=new T.ShaderMaterial({uniforms:U,vertexShader:'varying vec3 p,n,v;void main(){p=position;vec4 m=modelViewMatrix*vec4(position,1.);n=normalMatrix*normal;v=-m.xyz;gl_Position=projectionMatrix*m;}',fragmentShader:LIB+`varying vec3 p,n,v;
- void main(){float nv=max(dot(normalize(n),normalize(v)),0.);vec3 q=p;float r=length(q.xy*vec2(.95,.8)-vec2(0.,-.18));float sw=n3(vec3(q.xy*2.6+vec2(0.,-t*.12),q.z*3.+t*.16))*.6+n3(vec3(q.xy*5.5,t*.22))*.4;
- float a=smoothstep(1.05,.0,r)*(.62+.75*sw);a+=pow(1.-abs(2.*sw-1.),9.)*.28;a*=.42+.58*nv;vec3 g=mix(vec3(.10,.012,.0),vec3(1.05,.26,.018),smoothstep(.05,.55,a));g=mix(g,vec3(2.3,1.15,.30),smoothstep(.55,1.15,a));
- vec3 o=mix(vec3(.05,.014,.004),vec3(.42,.13,.02),a)*mix(1.5,1.,storm);g+=smoothstep(.70,.77,p.y)*vec3(.5,.2,.03);gl_FragColor=vec4(mix(o,g*1.12,glow),1.);${TM}}`});
- const liq=new T.Mesh(rb(1.68,1.56,.68,.13,24),lA);liq.position.y=.66;
- const met=new T.MeshStandardMaterial({color:C('#20262a'),metalness:1,roughness:.26,envMapIntensity:1.6}),brs=new T.MeshStandardMaterial({color:C('#c98544'),metalness:1,roughness:.24,envMapIntensity:1.5});
- const cg=new T.CylinderGeometry(.47,.47,.74,288,6);{const p=cg.attributes.position,q=cg.attributes.normal;for(let i=0;i<p.count;i++){const x=p.getX(i),z=p.getZ(i),r=Math.hypot(x,z);if(r>.4){const a=Math.atan2(z,x),edge=Math.abs(p.getY(i))>.36?0:1,k=1+.022*Math.cos(a*48)*edge;p.setX(i,x*k);p.setZ(i,z*k);if(Math.abs(q.getY(i))<.5){const s=.6*Math.sin(a*48)*edge;const nx=Math.cos(a)-Math.sin(a)*s,nz=Math.sin(a)+Math.cos(a)*s,l=Math.hypot(nx,nz);q.setXYZ(i,nx/l,0,nz/l)}}}}
- const cap=new T.Mesh(cg,met);cap.position.y=2.4;const ring=new T.Mesh(new T.CylinderGeometry(.44,.46,.16,64),brs);ring.position.y=1.9;const tube=new T.Mesh(new T.CylinderGeometry(.03,.03,.9,16),met);tube.position.y=1.5;
- const lc=document.createElement('canvas');lc.width=1024;lc.height=640;const lt=new T.CanvasTexture(lc);lt.encoding=T.sRGBEncoding;lt.anisotropy=8;const lab=new T.Mesh(new T.PlaneGeometry(1.5,.94),new T.MeshBasicMaterial({map:lt,transparent:true,toneMapped:false}));lab.position.set(0,.72,.468);B.add(body,liq,cap,ring,tube,lab);
- const halo=(()=>{const c=document.createElement('canvas');c.width=c.height=128;const x=c.getContext('2d'),g=x.createRadialGradient(64,64,0,64,64,64);g.addColorStop(0,'rgba(255,255,255,1)');g.addColorStop(.3,'rgba(255,255,255,.35)');g.addColorStop(1,'rgba(255,255,255,0)');x.fillStyle=g;x.fillRect(0,0,128,128);return new T.CanvasTexture(c)})();
- const sp=new T.Sprite(new T.SpriteMaterial({map:halo,color:new T.Color(.30,.085,.01),blending:T.AdditiveBlending,depthWrite:false,fog:false}));sp.scale.set(6,5.4,1);sc.add(sp);
- // judul di belakang botol
- const tc=document.createElement('canvas');tc.width=2048;tc.height=1024;const tt=new T.CanvasTexture(tc);tt.encoding=T.sRGBEncoding;tt.anisotropy=8;const tm=new T.MeshBasicMaterial({map:tt,alphaTest:.5,alphaToCoverage:true,toneMapped:false,fog:false});const title=new T.Mesh(new T.PlaneGeometry(1,1),tm);sc.add(title);
- let wide=null;function draw(){let x=lc.getContext('2d');x.clearRect(0,0,1024,640);x.fillStyle='#fff';x.textAlign='center';x.font='800 270px "Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif';{const k=Math.min(1.35,860/x.measureText('PALUNG').width);x.save();x.translate(512,350);x.scale(k,1);x.fillText('PALUNG',0,0);x.restore()}x.fillRect(302,404,420,5);x.font='600 54px "Sofia Sans",sans-serif';x.fillText('Eau de parfum, 50 ml',512,486);lt.needsUpdate=true;
-  x=tc.getContext('2d');x.clearRect(0,0,2048,1024);x.fillStyle='#fff';x.textBaseline='alphabetic';const f=s=>x.font=`800 ${s}px "Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif`,fit=(s,w)=>{f(900);const k=w/x.measureText(s).width;x.save();x.scale(k,1);x.fillText(s,0,0);x.restore()};
-  if(wide){x.save();x.translate(0,1000);f(1300);let k=720/x.measureText('PAL').width;x.scale(k,1);x.textAlign='left';x.fillText('PAL',0,0);x.restore();x.save();x.translate(2048,1000);f(1300);k=720/x.measureText('UNG').width;x.scale(k,1);x.textAlign='right';x.fillText('UNG',0,0);x.restore()}
-  else{f(1300);const k=2030/x.measureText('PALUNG').width;x.save();x.translate(1024,1000);x.scale(k,1);x.textAlign='center';x.fillText('PALUNG',0,0);x.restore()}tt.needsUpdate=true}
- document.fonts&&Promise.all(['800 90px "Sofia Sans Extra Condensed"','600 40px "Sofia Sans"'].map(f=>document.fonts.load(f))).then(()=>wide!==null&&draw()).catch(()=>{});
- // hujan dan percikan
- const RNn=1400,ra=[],re=[];for(let i=0;i<RNn;i++){const a=[rnd(),rnd(),rnd()];ra.push(...a,...a);re.push(0,1)}const rgm=new T.BufferGeometry();rgm.setAttribute('position',new T.Float32BufferAttribute(ra,3));rgm.setAttribute('e',new T.Float32BufferAttribute(re,1));
- const rain=new T.LineSegments(rgm,new T.ShaderMaterial({uniforms:U,transparent:true,depthWrite:false,vertexShader:`attribute float e;uniform float t;varying float a;void main(){float s=.9+position.x*.5;float y=fract(position.y-t*s);vec3 p=vec3((position.x-.5)*20.,y*10.-1.,position.z*16.-9.);p.y+=e*(.45+position.z*.2);p.x+=(y*10.+e*.5)*.16;a=(1.-e)*.32+.05;gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,fragmentShader:'varying float a;uniform float flash;void main(){gl_FragColor=vec4(.72,.86,.88,a*(1.+flash));}'}));rain.frustumCulled=false;sc.add(rain);
- const sa=[];for(let i=0;i<260;i++)sa.push(rnd(),rnd(),rnd());const sg=new T.BufferGeometry();sg.setAttribute('position',new T.Float32BufferAttribute(sa,3));const px={value:1};
- const spl=new T.Points(sg,new T.ShaderMaterial({uniforms:{...U,px},transparent:true,depthWrite:false,vertexShader:`uniform float t,px;uniform vec3 bp;varying float a;void main(){float k=t*(.7+position.z*.5)+position.x*9.;float f=fract(k),id=floor(k);float an=(position.x+fract(id*.37))*6.283;vec3 o=vec3(cos(an)*1.05,0.,sin(an)*.6);float v=1.1+position.y*1.9;vec3 p=bp+o+vec3(o.x*f*.9,v*f-2.9*f*f,o.z*f);a=(1.-f)*.8;gl_PointSize=(2.+position.z*5.)*px*(1.-f*.5);gl_Position=projectionMatrix*viewMatrix*vec4(p,1.);}`,fragmentShader:'varying float a;uniform float glow;void main(){float d=length(gl_PointCoord-.5);gl_FragColor=vec4(mix(vec3(.8,.9,.92),vec3(1.,.78,.55),glow*.6),a*smoothstep(.5,.1,d));}'}));spl.frustumCulled=false;sc.add(spl);
- // petir
- const bm=new T.MeshBasicMaterial({color:'#fff',transparent:true,blending:T.AdditiveBlending,depthWrite:false,toneMapped:false,fog:false,side:2}),bolt=new T.Mesh(new T.BufferGeometry(),bm);bolt.frustumCulled=false;bolt.renderOrder=-1;sc.add(bolt);
- const bg=new T.Sprite(new T.SpriteMaterial({map:halo,color:new T.Color(.07,.12,.14),blending:T.AdditiveBlending,depthWrite:false,fog:false,toneMapped:false}));bg.renderOrder=-1;sc.add(bg);let bx=0;
- function strike(){const seg=[],go=(a,b,d,w,lv)=>{let L=[a,b];for(let k=0;k<6;k++){const N=[L[0]];for(let i=1;i<L.length;i++){const p=L[i-1],q=L[i];N.push([(p[0]+q[0])/2+(Math.random()-.5)*d,(p[1]+q[1])/2+(Math.random()-.5)*d*.35],q)}L=N;d*=.54}
-  for(let i=1;i<L.length;i++){const f=1-i/L.length*(lv?.9:.45);seg.push([L[i-1],L[i],w*f])}if(lv<2)for(let k=0;k<(lv?2:6);k++){const i=6+Math.floor(Math.random()*(L.length-20)),s=Math.random()<.5?-1:1,l=(lv?3:8)*(.5+Math.random());go(L[i],[L[i][0]+s*l*.75,L[i][1]-l],d*20+l*.3,w*.42,lv+1)}};
-  bx=(Math.random()<.5?-1:1)*(7+Math.random()*9)*(cam.aspect<1?.42:1);go([bx+(Math.random()-.5)*8,24],[bx,0],7,.2,0);const v=[];for(const[a,b,w]of seg){v.push(a[0]-w,a[1],0,a[0]+w,a[1],0,b[0]-w,b[1],0,b[0]-w,b[1],0,a[0]+w,a[1],0,b[0]+w,b[1],0)}bolt.geometry.dispose();bolt.geometry=new T.BufferGeometry();bolt.geometry.setAttribute('position',new T.Float32BufferAttribute(v,3));bolt.position.z=-55;bg.position.set(bx,11,-56);bg.scale.set(30,46,1);U.fx.value=bx/62}
- // tentakel
- const NJ=26,NS=14,sk=wet(new T.MeshPhysicalMaterial({color:C('#4a1420'),roughness:.34,clearcoat:.7,clearcoatRoughness:.22}),5,1.3),sm=new T.MeshPhysicalMaterial({color:C('#b8705f'),roughness:.4,clearcoat:.6}),TN=[];
- const suck=new T.InstancedMesh(new T.TorusGeometry(.5,.24,7,14),sm,4*2*18);suck.frustumCulled=false;sc.add(suck);
- [[-2.5,-1.1,4.6,.40,1],[2.7,-1.5,5.2,.44,-1],[-4.8,-6,8.4,.72,1],[5.2,-7,9,.78,-1]].forEach(([x,z,L,r,s],k)=>{const g=new T.BufferGeometry(),n=(NJ+1)*(NS+1),ix=[];for(let i=0;i<NJ;i++)for(let j=0;j<NS;j++){const a=i*(NS+1)+j,b=a+NS+1;ix.push(a,b,a+1,a+1,b,b+1)}g.setAttribute('position',new T.BufferAttribute(new Float32Array(n*3),3));g.setAttribute('normal',new T.BufferAttribute(new Float32Array(n*3),3));g.setIndex(ix);const M=new T.Mesh(g,sk);M.frustumCulled=false;sc.add(M);TN.push({M,x,z,L,r,s,k,P:Array.from({length:NJ+1},()=>V3())})});
- const o3=new T.Object3D,Tn=V3(),Sd=V3(),Bn=V3(),tgt=V3(),tmp=V3();
- function tent(p,t,sx,mx,my){let q=0;TN.forEach(e=>{const l=e.L/NJ,x0=e.x*(e.k<2?Math.max(sx,.5):Math.max(sx,.36)),rise=(1-p)*e.L*1.15,near=e.k<2;let a=0;e.P[0].set(x0,-1.3-rise,e.z);
-  for(let i=1;i<=NJ;i++){const u=i/NJ;a=-e.s*.42*Math.sin(u*2.6)+e.s*(1.15+.18*Math.sin(t*.7+e.k*2))*Math.pow(u,2.2)+.13*Math.sin(t*.9+e.k*1.7-u*4.5);e.P[i].copy(e.P[i-1]).add(tmp.set(Math.sin(a)*l,Math.cos(a)*l,Math.sin(u*3+t*.5+e.k)*.18*l))}
-  // FABRIK
-  const R0=e.P[0].clone();tgt.set(U.bp.value.x+e.x*(near?.42:.5)*Math.max(sx,.5)+mx*.35+Math.sin(t*.8+e.k)*.14,(near?2.5+e.k*.45:5.2+(e.k-2)*.5)-my*.25+Math.sin(t*1.1+e.k*2)*.16-rise,near?-.35:e.z+1);
-  const mid=e.P[NJ-5];for(let it=0;it<4;it++){mid.lerp(tgt,.75);for(let i=NJ-6;i>=0;i--)e.P[i].sub(e.P[i+1]).setLength(l).add(e.P[i+1]);e.P[0].copy(R0);for(let i=1;i<=NJ-5;i++)e.P[i].sub(e.P[i-1]).setLength(l).add(e.P[i-1])}
-  let dA=Math.atan2(e.P[NJ-5].x-e.P[NJ-6].x,e.P[NJ-5].y-e.P[NJ-6].y);for(let i=NJ-4;i<=NJ;i++){dA-=e.s*(.42+.1*Math.sin(t*1.2+e.k));e.P[i].copy(e.P[i-1]).add(tmp.set(Math.sin(dA)*l*.8,Math.cos(dA)*l*.8,.02))}
-  for(let k=0;k<2;k++)for(let i=1;i<NJ;i++){tmp.copy(e.P[i-1]).add(e.P[i+1]).multiplyScalar(.5);e.P[i].lerp(tmp,.5)}
-  const po=e.M.geometry.attributes.position,no=e.M.geometry.attributes.normal;let c=0;for(let i=0;i<=NJ;i++){const u=i/NJ,r=e.r*Math.pow(1-u,.85)+.018;Tn.copy(e.P[Math.min(NJ,i+1)]).sub(e.P[Math.max(0,i-1)]).normalize();Sd.set(-e.s*-1,0,.55);Sd.set(e.s,0,.6).addScaledVector(Tn,-Sd.dot(Tn)).normalize();Bn.crossVectors(Tn,Sd);
-   for(let j=0;j<=NS;j++){const A=j/NS*6.2832,ca=Math.cos(A),sa=Math.sin(A),f=ca>0?1-.24*ca:1;tmp.set(0,0,0).addScaledVector(Sd,ca*f).addScaledVector(Bn,sa);po.setXYZ(c,e.P[i].x+tmp.x*r,e.P[i].y+tmp.y*r,e.P[i].z+tmp.z*r);tmp.normalize();no.setXYZ(c++,tmp.x,tmp.y,tmp.z)}
-   if(i>3&&i<22)for(const d of[-1,1]){o3.position.copy(e.P[i]).addScaledVector(Sd,r*.76).addScaledVector(Bn,d*r*.36);if(d>0)o3.position.addScaledVector(Tn,l*.5);o3.lookAt(tmp.copy(o3.position).add(Sd).addScaledVector(Bn,d*.35));o3.scale.setScalar(r*.5);o3.updateMatrix();suck.setMatrixAt(q++,o3.matrix)}}
-  po.needsUpdate=no.needsUpdate=true});suck.count=q;suck.instanceMatrix.needsUpdate=true}
-
- const E=x=>{x=Math.max(0,Math.min(1,x));return x*x*(3-2*x)},fogS=new T.Color(.15,.235,.24),fogD=new T.Color(.42,.72,.96);let sx=1,mx=0,my=0,smx=0,smy=0,F=0,nextS=1.2;
- function apply(n,t){const f=i=>n>=i?1:0,P=f(4),S=f(8);
-  U.wave.value=f(1);U.foam.value=f(3);U.pbr.value=P;U.glow.value=f(5);U.deep.value=f(7);U.storm.value=S;U.flash.value=f(10)?F:0;
-  sc.environment=S?eS:eD;sc.fog.color.copy(S?fogS:fogD);sc.fog.density=S?.024:.004;R.toneMappingExposure=S?1.1:1;
-  key.color.set(S?'#a9c9cc':'#fff4e0');key.intensity=S?1.5:P?2.2:1.5;key.position.set(-7,S?6:9,S?-7:6);hemi.intensity=P?(S?.12:.35):.95;amb.intensity=f(5)*(S?3:4);fl.intensity=f(10)?F*2:0;
-  const h=hgt(0,0,t),b=f(2);B.position.set(0,b?h[0]*.85+.02:.05,0);B.rotation.set(b?h[2]*.55:0,-.2+(b?Math.sin(t*.4)*.1:0),b?-h[1]*.6+.05:0);B.updateMatrixWorld();U.bp.value.copy(B.position);U.bi.value.copy(B.matrixWorld).invert();amb.position.set(B.position.x,B.position.y+.7,.9);
-  body.material=P?gA:pA;liq.visible=tube.visible=!!P;cap.material=P?met:pC;ring.material=P?brs:pB;lab.material.color.setScalar(1);
-  rocks.material=P?stone:toy;rocks.count=f(6)?RN:1;sp.visible=!!f(5);sp.position.set(0,B.position.y+.7,-1.3);
-  tm.color.setRGB(...(S?[.60+F*.3*f(10),.72+F*.25*f(10),.70+F*.25*f(10)]:[1,1,1]));
-  rain.visible=spl.visible=!!f(9);bolt.visible=bg.visible=!!f(10)&&F>.02;bm.opacity=Math.min(1,F*1.5);bg.material.opacity=F*.8;
-  const k=f(11)?Math.max(0,now-act[11]):0,e=1-Math.exp(-k*1.7);PG.children.forEach(m=>m.material=P?stone2:toy2);const X0=3.6*Math.max(sx,.44);
-  SH.forEach(s=>{const M=s.M,bang=e,dr=Math.sin(t*.5+s.ph)*.12*e;M.position.set(X0+s.s.x,s.s.y,-3.4+s.s.z).lerp(tmp.set(s.to.x*Math.max(sx,.5),s.to.y,s.to.z),bang);M.position.y+=dr;M.scale.setScalar(1-(1-s.k)*E(e));M.rotation.set(s.sp.x*(e*7+k*.25),s.sp.y*(e*7+k*.3),s.sp.z*e*5)});
-  const pr=f(12)?1-Math.exp(-Math.max(0,now-act[12])*1.5):0;TN.forEach(e=>e.M.visible=!!f(12));suck.visible=!!f(12);if(f(12))tent(pr,t,sx,smx,smy)}
-
- let W=0,H=0,dpr=Math.min(devicePixelRatio||1,1.5),acc=0,cnt=0;
- const size=()=>{const w=cv.parentNode.clientWidth,h=cv.parentNode.clientHeight;if(w===W&&h===H)return;W=w;H=h;R.setPixelRatio(dpr);px.value=dpr;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();const wd=cam.aspect>1.05,z=wd?9:12.4;cam.userData.z=z;const tan=Math.tan(35*Math.PI/360),vw=2*(z+5)*tan*cam.aspect;sx=Math.min(1,vw/13.5);if(wd!==wide){wide=wd;draw()}const tw=wd?Math.min(vw*.9,15):vw*.9;title.scale.set(tw,wd?Math.min(tw*.4,4.3):tw*.5,1);title.position.set(0,title.userData.y=wd?title.scale.y*.5+.35:4.8,-5)};
- addEventListener('pointermove',e=>{mx=e.clientX/innerWidth*2-1;my=e.clientY/innerHeight*2-1},{passive:true});
- let last=0,pS=0;const ln=$('line');
- function frame(ms){requestAnimationFrame(frame);const raw=(ms-last)/1000;last=ms;const dt=Math.min(.05,Math.max(0,raw)||.016);const r=demo.getBoundingClientRect();now+=dt;if(r.bottom<0||document.hidden)return;size();
-  if(raw<.5){acc+=raw;if(++cnt===45){const f=cnt/acc;$('fps').textContent=Math.round(f);if(f<38&&dpr>.6){dpr=Math.max(.6,dpr*.82);W=0}acc=cnt=0}}
-  const t=calm?3.2:now;U.t.value=t;smx+=(mx-smx)*Math.min(1,dt*3);smy+=(my-smy)*Math.min(1,dt*3);
-  if(calm){if(!bolt.geometry.attributes.position)strike();F=.55}else{F*=Math.exp(-dt*2.6);if(now>nextS&&cur>9){strike();F=1;nextS=now+3.1+Math.random()*2.6;thunder()}}
-  const s=Math.max(0,Math.min(2,-r.top/H));pS+=(s-pS)*(calm?1:1-Math.exp(-dt*5));const a=E(pS),b=E(pS-1),z=cam.userData.z,wd=wide?1:0;
-  title.position.y=title.userData.y-a*(wd?6.5:9);title.visible=a<.9;const ox=wd*(1.75*a-3.5*b);cam.position.set(smx*.35+ox*.9+Math.sin(t*.35)*.08,1.55+Math.sin(t*.5)*.06-smy*.12+(1-wd)*(.3-.9*(a-b*.0)),z-1.7*a*wd);cam.lookAt(ox+smx*.12,(wd?1.62:1.35)-(1-wd)*a*1.1,0);cam.rotateZ(calm?0:Math.sin(t*.42)*.008);sky.position.copy(cam.position);
-  if(wipe<1){wipe=Math.min(1,wipe+dt/.85);const e=E(wipe),x=Math.round(e*W);R.setScissorTest(true);if(x>0){R.setScissor(0,0,x,H);apply(cur,t);R.render(sc,cam)}if(x<W){R.setScissor(x,0,W-x,H);apply(from,t);R.render(sc,cam)}R.setScissorTest(false);ln.style.transform=`translateX(${x}px)`;ln.style.opacity=wipe<1?1:0}
-  else{ln.style.opacity=0;apply(cur,t);R.render(sc,cam)}}
- requestAnimationFrame(frame);
-}
-function start(d){paint();try{if(!self.THREE)throw Error('three');world()}catch(e){console.error('3D gagal:',e);$('cv').hidden=true;$('play').disabled=true;return}
- if(d&&Number.isInteger(d.cur)){cur=from=d.cur;paint();if(cur<12){demo.classList.remove('done');say(cur?K[cur-1][0]:'Dapetnya gini',cur?K[cur-1][1]:'“Bikin yang epik”')}}else if(!calm&&!scrollY)run()}
-const hot=self.claude?.hot;hot?.snapshot?.(()=>({cur}));hot?.ready?hot.ready(d=>start(d)):start(hot?.data);
+const P={50:['Botol 50 ml',489000],isi:['Isi ulang 50 ml',349000],5:['Coba dulu, 5 ml',69000]},$=i=>document.getElementById(i),rp=n=>'Rp'+n.toLocaleString('id-ID');
+let cart={},n=1;try{const c=JSON.parse(localStorage.getItem('palung-cart')||'{}');for(const k in c)if(P[k]&&c[k]>0)cart[k]=Math.min(9,c[k]|0)}catch(e){}
+const size=()=>document.querySelector('[name=size]:checked').value;
+function draw(){try{localStorage.setItem('palung-cart',JSON.stringify(cart))}catch(e){}
+ const k=Object.keys(cart);$('count').textContent=k.reduce((a,x)=>a+cart[x],0);$('total').textContent=rp(k.reduce((a,x)=>a+cart[x]*P[x][1],0));$('pay').disabled=!k.length;$('pay').style.opacity=k.length?1:.4;
+ $('items').innerHTML=k.length?k.map(x=>`<div class="it"><i></i><div><b>Palung</b><br>${P[x][0]}<div class="qty"><button data-k="${x}" data-d="-1" aria-label="Kurangi ${P[x][0]}">−</button><output>${cart[x]}</output><button data-k="${x}" data-d="1" aria-label="Tambah ${P[x][0]}">+</button></div></div><span>${rp(P[x][1]*cart[x])}</span></div>`).join(''):'<p style="padding:18px 0">Belum ada isinya. Kalau masih ragu, mulai dari ukuran 5 ml.</p>'}
+function price(){$('qty').textContent=n;$('price').textContent=rp(P[size()][1]*n)}
+$('less').onclick=()=>{n=Math.max(1,n-1);price()};$('more').onclick=()=>{n=Math.min(9,n+1);price()};
+document.querySelectorAll('[name=size]').forEach(r=>r.onchange=price);
+$('form').onsubmit=e=>{e.preventDefault();const s=size();cart[s]=Math.min(9,(cart[s]||0)+n);n=1;price();draw();show()};
+const show=()=>{$('msg').textContent='Ongkos kirim dihitung setelah alamat diisi.';$('cart').showModal()};
+$('open').onclick=show;$('close').onclick=()=>$('cart').close();$('cart').onclick=e=>{if(e.target===$('cart'))$('cart').close()};
+$('items').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;cart[k]=Math.min(9,cart[k]+ +b.dataset.d);if(cart[k]<1)delete cart[k];draw()};
+$('pay').onclick=()=>$('msg').textContent='Pembayaran belum aktif karena ini halaman contoh.';
+const top=()=>$('top').classList.toggle('on',scrollY>innerHeight*.86);addEventListener('scroll',top,{passive:true});top();price();draw();
 }</script>
 </body></html>

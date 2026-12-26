@@ -1,43 +1,31 @@
-# Palung: landing page parfum, 12 keyword
+# Palung: landing page parfum
 
-Landing page parfum pria (tetap nyaman untuk unisex) dengan adegan 3D yang berubah dari mainan plastik menjadi laut badai, satu keyword teknis demi satu keyword.
+Landing page parfum pria yang nyaman untuk unisex, dengan foto produk realistis, tiga tahap aroma, pilihan ukuran, dan keranjang belanja.
 
-![Botol parfum Palung di laut badai](preview.jpg)
+![Halaman pembuka Palung](preview.jpg)
 
-Idenya: "bikin yang epik" itu harapan, bukan prompt. Sebut nama tekniknya, lalu beri angka.
+Lihat langsung: https://nan022.github.io/palung-parfum/
 
-## 12 keyword
+## Konsep prompt
 
-| No | Keyword | Efeknya |
-|---|---|---|
-| 1 | Gerstner Waves | Lembaran biru jadi lautan |
-| 2 | Buoyancy | Botol ikut terombang-ambing |
-| 3 | Jacobian Foam | Puncak ombak berbuih |
-| 4 | PBR Materials | Plastik jadi kaca basah |
-| 5 | Subsurface Glow | Cairan menyala dari dalam |
-| 6 | GPU Instancing | Satu karang jadi gugusan |
-| 7 | Depth Absorption | Laut punya kedalaman |
-| 8 | Raymarched Clouds | Badai datang |
-| 9 | GPU Particles | Hujan dan percikan air |
-| 10 | Fractal Lightning | Petir membelah langit |
-| 11 | Voronoi Fracture | Karang pecah berkeping |
-| 12 | Inverse Kinematics | Tentakel meraih botol |
+"Foto parfum mewah" terlalu luas. Sebut istilah teknis yang spesifik, lalu beri angka:
 
-Prompt lengkapnya bisa disalin dari bagian bawah halaman.
+| Tujuan | Yang ditulis di prompt |
+|---|---|
+| Label tajam, latar lembut | `100 mm macro, f/5.6` |
+| Tepi kaca tegas | `dark-field lighting, strip softbox, black flags` |
+| Botol menyatu dengan tempatnya | `caustics, mirror reflection, Fresnel falloff` |
+| Tangan terlihat asli | `visible skin texture, 85 mm, f/2.8` |
+| Botol konsisten di semua foto | Foto pertama dipakai sebagai gambar acuan |
 
 ## Menjalankan
 
-Tidak perlu build. Buka `index.html` di browser, atau:
+Tidak perlu build. Buka `index.html` di browser, atau jalankan `npx serve .`
 
-```bash
-npx serve .
-```
-
-Butuh internet untuk memuat Three.js 0.147.0 (jsDelivr) dan Google Fonts, serta browser dengan WebGL 2.
+Untuk mengganti foto, timpa file di folder `img/` dengan nama yang sama.
 
 ## Catatan
 
-- Semua isi ada di satu file: `index.html`.
-- Resolusi turun otomatis kalau fps rendah, dan animasi berhenti kalau `prefers-reduced-motion` aktif.
-- Merek, produk, dan harga di halaman ini rekaan.
-- Konsep before-after per keyword terinspirasi dari [reel @kelasngedit.ai](https://www.instagram.com/reel/DhXVjrwu5qW/).
+- Pembayaran belum aktif. Isi keranjang hanya disimpan di browser pengunjung.
+- Merek, produk, spesifikasi, dan harga di halaman ini rekaan. Foto dibuat dengan AI.
+- Konsep prompt per keyword terinspirasi dari [reel @kelasngedit.ai](https://www.instagram.com/reel/DhXVjrwu5qW/).
