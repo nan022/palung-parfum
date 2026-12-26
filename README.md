@@ -20,9 +20,16 @@ Lihat langsung: https://nan022.github.io/palung-parfum/
 
 ## Menjalankan
 
-Tidak perlu build. Buka `index.html` di browser, atau jalankan `npx serve .`
+Tidak perlu build. Jalankan `npx serve .` lalu buka alamat yang muncul.
 
 Untuk mengganti foto, timpa file di folder `img/` dengan nama yang sama.
+
+## Animasi
+
+- Foto pembuka digerakkan shader WebGL: ombak, awan, kabut, dan pantulan. File `*-topeng.png` memisahkan botol dari laut, dan `*-latar.jpg` berisi latar tanpa botol. Kalau mengganti foto pembuka, kedua file ini harus dibuat ulang.
+- Bagian aroma memakai cahaya yang berpindah mengikuti scroll.
+- Semua animasi mati kalau `prefers-reduced-motion` aktif.
+- Buka lewat server lokal, bukan klik dua kali `index.html`, supaya foto pembukanya bergerak.
 
 ## Catatan
 
